@@ -1,0 +1,12 @@
+10000 Random:
+{'Dataset': '10000 Random', 'Time (ms)': 113.65103721618652, 'Memory (KB)': 7.90625, 'Comparisons': 161768}
+
+10000 Reversed:
+{'Dataset': '10000 Reversed', 'Time (ms)': 113.88683319091797, 'Memory (KB)': 8.1171875, 'Comparisons': 156246}
+
+100000 Random:
+{'Dataset': '100000 Random', 'Time (ms)': 1368.316888809204, 'Memory (KB)': 9.6796875, 'Comparisons': 1898213}
+
+100000 Reversed:
+{'Dataset': '100000 Reversed', 'Time (ms)': 1432.939052581787, 'Memory (KB)': 9.0859375, 'Comparisons': 1944941}
+
